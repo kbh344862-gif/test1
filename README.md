@@ -1,1 +1,1 @@
-#internship git practice
+# Internship Git Practice for Interns
